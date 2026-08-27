@@ -1,0 +1,6 @@
+{
+  "name": "GreenNXT",
+  "description": "Smart Facility Digital Twin Control Center simulating IoT telemetry, ML fan speed modulation, automated CMMS, and Flutter codebase reference hub.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
